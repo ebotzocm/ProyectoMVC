@@ -5,17 +5,17 @@
 
 
 <div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://docs.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+    <h1 class="display-4">Bienvenidos</h1>
+    <p>Obtenga información <a href="https://docs.microsoft.com/aspnet/core">sobre cómo crear aplicaciones web con ASP.NET Core</a>.</p>
 </div>
 <p>@ViewBag.Mensaje1</p>
 <p>@ViewData["Mensaje2"]</p>
 
-<p>Precio: @(ViewBag.Precio * 2)</p>
+<p>Precio1: @(ViewBag.Precio * 2)</p>
 <p>Precio2: @((decimal)ViewData["Precio2"]* 2)</p>
 
-<p>Precio: @(ViewBag.Fecha1.AddDays(1) )</p>
-<p>Precio2: @(((DateTime)ViewData["Fecha2"]).AddDays(1))</p>
+<p>Fecha1: @(ViewBag.Fecha1.AddDays(1) )</p>
+<p>Fecha2: @(((DateTime)ViewData["Fecha2"]).AddDays(1))</p>
 
 
 @* 
